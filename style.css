@@ -1,0 +1,159 @@
+body {
+    background-color: rgb(6, 20, 34);
+    border: 5px solid white;
+    border-radius: 20px;
+
+}
+
+.div1 {
+    width: 450px;
+    height: 150px;
+    border-radius: 20px;
+    background-color: white;
+    border: 7px solid red;
+    align-items: center;
+    font-size: xx-large;
+    text-align: center;
+    justify-content: center;
+    color: rgb(125, 24, 179);
+    margin-left: 400px;
+    font-weight: bold;
+    box-shadow: 5px 5px 10px magenta;
+    font-style: italic;
+
+}
+
+#main {
+    border: 7px solid green;
+    margin-bottom: 20px;
+    padding: 20px;
+
+}
+#card {
+    display: flex;
+    justify-content: space-between;
+}
+.div2 {
+   width: 230px;
+    height: 280px;
+    border-radius: 20px;
+    background-color: white;
+    border: 7px solid red;
+    font-size: 18px;
+    color: rgb(80, 14, 115);
+    padding: 10px;
+    font-style: italic;
+    box-shadow: 5px 5px 10px magenta;
+    font-weight: bold;
+
+}
+.div3 {
+   width: 250px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: white;
+    border: 7px solid red;
+    align-items: center;
+    font-size: x-large;
+    text-align: center;
+    justify-content: center;
+    color: rgb(62, 3, 93);
+    box-shadow: 5px 5px 10px magenta;
+    font-style: italic;
+    font-weight: bold;
+
+
+
+}
+#card1 {
+    display: flex;
+    justify-content: space-between;
+}
+.div4 {
+   width: 250px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: white;
+    border: 7px solid red;
+    color: rgb(42, 8, 60);
+    margin-top: 60px;
+    background-image: url(https://images.unsplash.com/photo-1757258632083-e9b8a5345047?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwyNnx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: 5px 5px 10px magenta;
+
+    
+}
+.div5 {
+   width: 250px;
+    height: 300px;
+    border-radius: 20px;
+    background-color: white;
+    border: 7px solid red;
+    align-items: center;
+    font-size: 20px;
+    text-align: center;
+    color: rgb(65, 35, 81);
+    margin-top: 60px;
+    box-shadow: 5px 5px 10px magenta;
+    font-style: italic;
+    font-weight: bold;
+    
+
+}
+.button {
+    background-color: red;
+    border-radius: 10px;
+}
+
+#store {
+    background-color: green;
+    border: 7px solid blueviolet;
+    text-align: center;
+    justify-content: space-between;
+    margin-left: 300px;
+    width: 800px;
+
+}
+.Fruits {
+    background-color: yellow;
+    width: 350px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+    font-style: italic;
+    font-size: large;
+}
+.Vegetables {
+    background-color: yellow;
+    width: 350px;
+    height: 300px;
+    border: 2px solid black;
+    margin: 20px;
+    /* font-weight: bold; */
+    font-size: large;
+    font-style: italic;
+}
+.Items {
+    background-color: yellow;
+    border: 2px solid black;
+    font-size: large;
+    font-style: italic;
+}
+.MANGO {
+    display: flex;
+}
+.offer {
+    display: flex;
+    background-color: green;
+    border: 7px solid red;
+    width: 450px;
+    height: 80px;
+    position: fixed;
+    text-align: center;
+    margin-left: 400px;
+    border-radius: 20px;
+    padding: 20px;
+    left: 0;
+    right: 0;
+}
